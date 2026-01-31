@@ -1,0 +1,41 @@
+/* App specific styles */
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 275px;
+  border-right: 1px solid rgb(207, 217, 222);
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.main-content {
+  flex: 1;
+  max-width: 600px;
+  border-right: 1px solid rgb(207, 217, 222);
+}
+
+.right-sidebar {
+  width: 350px;
+  padding: 1rem;
+}
+
+@media (max-width: 1024px) {
+  .right-sidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .sidebar {
+    width: auto;
+  }
+
+  .main-content {
+    max-width: 100%;
+  }
+}
